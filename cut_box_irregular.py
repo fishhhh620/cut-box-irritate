@@ -56,7 +56,7 @@ CONTAINER_CONFIGS = {
                 'height':    5,
                 'z_offset':  0,
                 'item_min': [2, 2, 2],
-                'item_max': [7, 7, 2],
+                'item_max': [7, 7, 5],  # 修复：原为2，层高5不能被2整除，导致无限循环；改为5允许货物贴满层高
             },
             {
                 'length':   14,
@@ -86,7 +86,7 @@ CONTAINER_CONFIGS = {
                 'height':    5,
                 'z_offset':  0,
                 'item_min': [2, 2, 2],
-                'item_max': [12, 18, 2],
+                'item_max': [12, 18, 5],  # 修复：原为2，层高5不能被2整除，导致无限循环；改为5允许货物贴满层高
             },
             {
                 'length':   24,
